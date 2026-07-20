@@ -1,0 +1,496 @@
+:root {
+  --primary-color: #cbfe1c;
+}
+body {
+  font-family: "Chakra Petch";
+  background-color: #0b0e13;
+}
+/* start of nav section */
+nav {
+  background-color: #0b0e13;
+  z-index: 999999;
+}
+#nav .y-btn {
+  background-color: var(--primary-color);
+  color: #0b0c10;
+  transition: 0.3s all ease;
+}
+#nav a {
+  color: #fff;
+}
+#nav .nav-link.active {
+  color: var(--primary-color) !important;
+}
+#nav .y-t {
+  color: var(--primary-color);
+}
+#nav a:hover {
+  color: var(--primary-color);
+}
+#nav .y-btn:hover {
+  background-color: #a3cc16;
+  position: relative;
+  overflow: hidden;
+}
+#nav .y-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 30%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transform: skewX(-25deg);
+}
+#nav .y-btn:hover::after {
+  left: 150%;
+  transition: 0.6s all ease-in-out;
+}
+/* end of nav section */
+/* start of home sectoin */
+.hero-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.9)),
+    url(../images-20260708T154816Z-3-001/images/hero-bg.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+}
+#home h1 {
+  font-family: "Days One";
+}
+#home .sp-g {
+  color: var(--primary-color);
+}
+#home .p-light {
+  color: #c5c6c7;
+}
+#home .y-btn {
+  background-color: var(--primary-color);
+  color: #0b0c10;
+  transition: 0.3s all ease;
+}
+#home .y-btn:hover {
+  background-color: #a3cc16;
+  position: relative;
+  overflow: hidden;
+}
+#home .y-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 30%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transform: skewX(-25deg);
+}
+#home .y-btn:hover::after {
+  left: 150%;
+  transition: 0.6s all ease-in-out;
+}
+#home .b-btn {
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+#home .b-btn:hover {
+  background-color: var(--primary-color);
+  color: #0b0c10;
+}
+#home .b-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 30%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transform: skewX(-25deg);
+}
+#home .b-btn:hover::after {
+  left: 150%;
+  transition: 0.6s all ease-in-out;
+}
+#home img {
+  max-height: 500px;
+  z-index: 1;
+  border: 5px solid #b6f93b;
+}
+#home .players-badge {
+  bottom: -20px;
+  left: -20px;
+  background: #0b0e13;
+  border: 2px solid #24272b;
+  z-index: 2;
+  min-width: 100px;
+}
+#home .fa-trophy {
+  color: var(--primary-color);
+}
+#home .small-text {
+  font-size: 0.75rem;
+}
+/* end of home sectoin */
+
+/* start of Games section */
+#ourGames .p-head-g {
+  color: var(--primary-color);
+}
+#ourGames .p-head-g::after,
+#ourGames .p-head-g::before {
+  content: "";
+  width: 50px;
+  height: 2px;
+}
+#ourGames .p-head-g::after {
+  background: linear-gradient(to right, var(--primary-color), transparent);
+}
+#ourGames .p-head-g::before {
+  background: linear-gradient(to left, var(--primary-color), transparent);
+}
+#ourGames .h2-games {
+  font-family: "Days One";
+}
+#ourGames img {
+  aspect-ratio: 16 / 12;
+  object-fit: cover;
+}
+#ourGames .g-layer {
+  right: 0;
+  left: 0;
+  background-image: linear-gradient(
+    to top,
+    rgba(163, 219, 13, 0.9) 0%,
+    rgba(163, 219, 13, 0.4) 20%,
+    rgba(163, 219, 13, 0.1) 100%
+  );
+  transition: 0.3s all;
+}
+#ourGames .img-holder:hover .g-layer {
+  opacity: 1 !important;
+  border: 3px solid var(--primary-color);
+}
+#ourGames .badge {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+#ourGames .y-icon {
+  color: var(--primary-color);
+}
+#ourGames .badges {
+  top: -100px;
+  transition: 0.5s all;
+}
+#ourGames .p-badge {
+  bottom: -100px;
+  transition: 0.5s all;
+}
+#ourGames .img-holder:hover .badges {
+  top: 0px;
+}
+#ourGames .img-holder:hover .p-badge {
+  bottom: 0px;
+}
+#ourGames .btn-control {
+  width: 50px;
+  height: 50px;
+  transition: 0.5s all;
+}
+#ourGames .btn-control:hover {
+  color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+#ourGames .b-btn {
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+#ourGames .b-btn:hover {
+  background-color: var(--primary-color);
+  color: #0b0c10;
+}
+/* end of Games section */
+
+/* start of what we do section */
+
+.p-head-g {
+  color: var(--primary-color);
+}
+.p-head-g::after,
+.p-head-g::before {
+  content: "";
+  width: 50px;
+  height: 2px;
+}
+.p-head-g::after {
+  background: linear-gradient(to right, var(--primary-color), transparent);
+}
+.p-head-g::before {
+  background: linear-gradient(to left, var(--primary-color), transparent);
+}
+.h2-games {
+  font-family: "Days One";
+}
+#doing .head-games span {
+  color: var(--primary-color);
+}
+#doing .b-div {
+  background-color: #1a1a1a;
+  height: 300px;
+  transition: 0.3s all;
+}
+#doing .d-div {
+  background-color: #1e2939;
+  color: var(--primary-color);
+  transition: 0.3s all;
+}
+.days-font {
+  font-family: "Days One";
+}
+#doing .tr-div {
+  bottom: -100px;
+  right: -100px;
+  width: 30px;
+  height: 30px;
+  background-color: var(--primary-color);
+  clip-path: polygon(0 100%, 100% 100%, 100% 0);
+  transition: 0.3s all;
+}
+#doing .tr-div2 {
+  top: -100px;
+  left: -100px;
+  width: 30px;
+  height: 30px;
+  background-color: var(--primary-color);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  transition: 0.3s all;
+}
+#doing .b-div:hover {
+  border-color: var(--primary-color) !important;
+}
+#doing .b-div:hover .d-div {
+  background-color: var(--primary-color);
+  color: #000;
+}
+#doing .b-div:hover .tr-div {
+  bottom: 20px;
+  right: 20px;
+}
+#doing .b-div:hover .tr-div2 {
+  top: 20px;
+  left: 20px;
+}
+.glow-line {
+  height: 3px;
+  width: 60%;
+  background: linear-gradient(90deg, transparent, #adff2f 80%, transparent);
+  box-shadow:
+    0 0 10px #adff2f,
+    0 0 20px #adff2f;
+  opacity: 0.8;
+}
+/* end of what we do section */
+
+/* start of animation section */
+.bg-animation {
+  background-image: radial-gradient(
+    ellipse 70% 80% at center,
+    rgba(168, 211, 26, 0.9) 0%,
+    rgba(11, 11, 19, 0.2) 60%,
+    transparent 100%
+  );
+}
+#animation .logo-slider-wrapper {
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+}
+#animation .logo-slider-wrapper::before,
+#animation .logo-slider-wrapper::after {
+  content: "";
+  height: 100%;
+  width: 150px;
+  position: absolute;
+  z-index: 2;
+}
+#animation .logo-slider-wrapper::before {
+  left: 0;
+  top: 0;
+  background: linear-gradient(to right, #0d0d11 0%, transparent 100%);
+}
+#animation .logo-slider-wrapper::after {
+  right: 0;
+  top: 0;
+  background: linear-gradient(to left, #0d0d11 0%, transparent 100%);
+}
+#animation .logo-slider-track {
+  display: flex;
+  width: max-content;
+  animation: infinite-scroll 20s linear infinite;
+}
+#animation .reverse-track {
+  animation: infinite-scroll-reverse 20s linear infinite;
+}
+#animation .logo-slide-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 40px;
+  padding-right: 40px;
+}
+#animation .sponsor-logo {
+  height: 100px;
+  width: auto;
+  object-fit: contain;
+}
+@keyframes infinite-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-40%);
+  }
+}
+@keyframes infinite-scroll-reverse {
+  0% {
+    transform: translateX(-40%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+/* end of animation section */
+
+/* start of team section */
+#team img {
+  height: 20rem;
+}
+#team h5 {
+  font-family: "Days One";
+}
+
+#team .y-p {
+  color: var(--primary-color);
+  font-size: 14px;
+}
+#team .vertical-text {
+  writing-mode: sideways-rl;
+}
+#team .upper-div {
+  background-color: rgba(0, 0, 0, 0.5);
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: grayscale(100%);
+  transition: 1s all cubic-bezier(0.25, 1, 0.5, 1);
+}
+#team .img-wrapper:hover .upper-div {
+  transform: translateY(-100%);
+}
+
+/* end of team section */
+
+/*  start of contact section */
+.bg-contact {
+  background-color: #0e1521;
+}
+#contact .bg-l-d {
+  background-color: #1e2939;
+}
+#contact .bg-y {
+  background-color: var(--primary-color);
+  width: 4rem;
+  height: 4rem;
+}
+#contact h3 {
+  font-family: "Days One";
+}
+#contact .g-div {
+  background: linear-gradient(to right, #d4e815, #6be675);
+}
+#contact .icon-div {
+  color: var(--primary-color);
+  width: 3rem;
+  height: 3rem;
+}
+#contact .form-control,
+#contact .form-select {
+  background-color: #364153;
+  box-shadow: none;
+}
+#contact .form-control:focus,
+#contact .form-select:focus {
+  border: 2px solid var(--primary-color) !important;
+}
+#contact .y-btn {
+  background-color: var(--primary-color);
+  color: #0b0c10;
+  transition: 0.3s all ease;
+}
+#contact .y-btn:hover {
+  background-color: #a3cc16;
+  position: relative;
+  overflow: hidden;
+}
+#contact .y-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 30%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transform: skewX(-25deg);
+}
+#contact .y-btn:hover::after {
+  left: 150%;
+  transition: 0.6s all ease-in-out;
+}
+#contact .s-line {
+  width: 100%;
+  height: 0.5px;
+}
+#contact .time {
+  color: var(--primary-color);
+}
+/* end of contact section */
+
+/* start of footer section */
+#footer .y-t {
+  color: var(--primary-color);
+}
+#footer a {
+  display: block;
+}
+#footer a:hover {
+  color: var(--primary-color) !important;
+}
+#footer .s-line {
+  width: 100%;
+  height: 0.5px;
+}
+/* end of footer section */
